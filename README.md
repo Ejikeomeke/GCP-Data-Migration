@@ -32,5 +32,5 @@ Parch & Posey is to migrate their PostgreSQL database to Google Cloud Platform's
 ## Project Workflow
 1. PLANNING AND ASSESSMENT: Analyzed the current on-premise PostgreSQL database size, performance metrics, and dependencies. Defined the target Cloud SQL for PostgreSQL instance specifications.
 2. NETWORK SETUP: Established secure and reliable network connectivity between Parch&Posey's server and the chosen GCP region.
-3. DMS JOB CONFIG AND DATA DUMP: Set up a Database Migration Service (DMS) job, specifying the on-premise PostgreSQL instance as the source and the newly created Cloud SQL instance as the destination.
-4. TESTING AND VALIDATION: Thoroughly test the migrated database in Cloud SQL with a staging environment to ensure data integrity and application compatibility. 
+3. DMS JOB CONFIG AND DATA DUMP: Provisioned a Database Migration Service (DMS) job, specifying the on-premise PostgreSQL instance as the source and the newly created Cloud SQL instance as the destination.
+4. TESTING AND VALIDATION: Thoroughly tested the migrated database in Cloud SQL with a staging environment to ensure data integrity and application compatibility. 
